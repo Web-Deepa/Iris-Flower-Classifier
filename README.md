@@ -80,5 +80,5 @@ The dataset is small, and the model only knows three species. Any other flower w
 ## Author
  
 Deepa Paneru, Computer Engineering student, NAST, Dhangadhi  
-[LinkedIn]: [Web-Deepa](https://linkedin.com/in/Web-Deepa)
+[Linkedin]: [Web-Deepa](https://linkedin.com/in/Web-Deepa)
  
