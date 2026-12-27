@@ -1,0 +1,5 @@
+Model,Best Score,Best Params
+SVM,0.975,"{'model__C': 0.1, 'model__kernel': 'linear'}"
+KNN,0.9666666666666668,{'model__n_neighbors': 3}
+Logistic Regression,0.9666666666666668,{'model__C': 10.0}
+Decision Tree,0.9583333333333334,{'model__max_depth': 3}
